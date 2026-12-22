@@ -1,0 +1,35 @@
+== Changelog ==
+
+= 3.1 =
+* Fixed: variation images are now deleted with a variable product, whether you delete it yourself (Delete Permanently, Empty Trash) or WordPress empties the Trash automatically. WooCommerce moves variations to the Trash with their parent, and the plugin was not finding them there
+* Fixed: an image used only by the deleted product's own variations is no longer kept as still in use
+* Fixed: the admin bar switch now sets image deletion to exactly what you click. A double click, or a browser loading the link twice, could switch it straight back, so it looked stuck
+* Fixed: after using the switch you stay on the page you were on instead of landing on the Dashboard
+* Fixed: when an image is kept because another product still uses it, a warning now appears on your next admin screen. The warning existed before but never showed
+* New: a message tells you when the switch link has expired, instead of nothing happening
+* New: declared compatible with WooCommerce High-Performance Order Storage
+* New: WordPress knows the plugin needs WooCommerce, so it cannot be activated without it
+* New: the admin texts can be translated, and the plugin removes its settings when you delete it
+* Code cleaned up to follow the WordPress coding standards
+* Tested with WordPress 7.2 and WooCommerce 11.4
+* New plugin icon, banner and screenshots, a rewritten readme and a WordPress Playground live preview
+
+= 3.0 =
+* Added support for variation images
+* Implemented shared image protection (prevents deleting images used by other products)
+* Fixed deletion logic to work only on permanent delete (not on move to trash)
+* Rework support for bulk delete on empty trash
+* Added admin bar toggle to enable/disable image deletion
+* Improved logging with detailed step-by-step tracking (WC Logger)
+* Improved database queries to ignore trashed products
+* Fixed multiple edge cases and improved overall reliability
+* Performance improvements (100 simple products in < 10 seconds)
+
+= 2.0 =
+* rewrote plugin logic for better handling of both database and filesystem
+* implemented multiple safeguards and error-checking
+* fixed a bug where in some cases the files would not get deleted
+* added logging (wc logs) for easy tracking of the activity
+
+= 1.0 =
+* Initial release
